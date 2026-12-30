@@ -1,0 +1,10 @@
+{
+  "name": "notane",
+  "version": "1.0.2",
+  "description": "Find and change tasks, pages, databases and records in Notane.",
+  "mcpServers": {
+    "notane": {
+      "httpUrl": "https://mcp.notane.app/mcp"
+    }
+  }
+}

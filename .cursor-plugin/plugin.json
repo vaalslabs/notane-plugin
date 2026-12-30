@@ -1,0 +1,13 @@
+{
+  "name": "notane",
+  "version": "1.0.2",
+  "description": "Find and change tasks, pages, databases and records in Notane.",
+  "author": {
+    "name": "vaalslabs"
+  },
+  "homepage": "https://notane.app",
+  "repository": "https://github.com/vaalslabs/notane-plugin",
+  "license": "MIT",
+  "mcpServers": "./mcp.json",
+  "skills": "./skills/"
+}

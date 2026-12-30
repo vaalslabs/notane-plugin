@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "notane",
+  "version": "1.0.2",
+  "description": "Find and change tasks, pages, databases and records in Notane.",
+  "author": {
+    "name": "vaalslabs"
+  },
+  "homepage": "https://notane.app",
+  "repository": "https://github.com/vaalslabs/notane-plugin",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Notane",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      }
+    }
+  }
+}
